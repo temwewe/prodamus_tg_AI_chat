@@ -1,0 +1,2 @@
+1 [tool.vercel]
+   2 entrypoint = "api.webhook:app"
